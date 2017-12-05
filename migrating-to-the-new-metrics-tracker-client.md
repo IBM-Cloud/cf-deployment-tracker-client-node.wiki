@@ -13,6 +13,7 @@ Should you decide to not migrate to the new client, please disable deployment tr
   * Update your README (links to the deployment stats badge, privacy notice, etc)
 
 ### Migration steps
+To migrate to the new tracking infrastructure:
 * Remove the deployment tracker Node.js client dependency from your application
   * Remove the call to `require("cf-deployment-tracker-client").track();`
   * Remove the `cf-deployment-tracker-client` dependency from your `package.json`
