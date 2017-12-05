@@ -1,5 +1,5 @@
 ### Overview
-* The [Deployment Tracker Service](https://github.com/IBM-Bluemix/cf-deployment-tracker-service) is discontinued and will be shut down in 2018.
+* The [Deployment Tracker Service](https://github.com/IBM-Bluemix/cf-deployment-tracker-service) is discontinued and will be shut down in 2018. [Learn more...](https://github.com/IBM-Bluemix/cf-deployment-tracker-service/wiki/Deployment-Tracker-Service-status)
 * Follow the steps below to migrate to the new  [metrics collector service](https://github.com/IBM/metrics-collector-service).
 
 ### Why you should consider migrating ASAP
