@@ -6,6 +6,12 @@
  * The existing Deployment Tracker Service no longer stores deployment tracking information that the Node.js Deployment Tracker client you are using is sending.
  * Existing links to the deployment badge image and the "Deploy to IBM Cloud" image that you might have embedded in your README will be broken soon.
 
+### Disabling deployment tracking
+Should you decide to not migrate to the new client, please disable deployment tracking:
+  * Remove the call to `require("cf-deployment-tracker-client").track();`
+  * Remove the `cf-deployment-tracker-client` dependency from your `package.json`
+  * Update your README (links to the deployment stats badge, privacy notice, etc)
+
 ### Migration steps
 * Remove the deployment tracker Node.js client dependency from your application
   * Remove the call to `require("cf-deployment-tracker-client").track();`
