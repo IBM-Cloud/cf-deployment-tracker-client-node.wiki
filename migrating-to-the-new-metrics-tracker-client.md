@@ -1,12 +1,15 @@
 ### Overview
 * The [Deployment Tracker Service](https://github.com/IBM-Bluemix/cf-deployment-tracker-service) is discontinued and will be shut down in 2018.
 * Follow the steps below to migrate to the new  [metrics collector service](https://github.com/IBM/metrics-collector-service).
-  > Deployment statistics that were collected by the Deployment Tracker Service will not be migrated.
+
+### Why you should consider migrating ASAP
+ * The existing Deployment Tracker Service no longer stores deployment tracking information that the Node.js Deployment Tracker client you are using is sending.
+ * Existing links to the deployment badge image and the "Deploy to IBM Cloud" image that you might have embedded in your README will be broken soon.
 
 ### Migration steps
 * Remove the deployment tracker Node.js client dependency from your application
   * Remove the call to `require("cf-deployment-tracker-client").track();`
-  * Remove the `cf-deployment-tracker-client` dependency in `package.json`
+  * Remove the `cf-deployment-tracker-client` dependency from your `package.json`
 * Add the [metrics tracker Node.js client](https://github.com/IBM/metrics-collector-client-node) dependency to your application
   * Add the metrics-tracker-client dependency to your `package.json`
     ```
@@ -33,5 +36,6 @@
    * Open https://metrics-tracker.mybluemix.net/stats and log in (access is restricted to IBM employees)
    * Locate your repository entry
    * Open the repository details page and note the new button/badge URLs
-   * Update your existing `README.md` and other collateral with the designated URL/markdown code 
+   * Update your existing `README.md` and other collateral with the designated URL/markdown code. 
   
+Note: The existing deployment statistics for your repository will not be migrated.
